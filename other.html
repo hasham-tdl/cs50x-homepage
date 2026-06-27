@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>RANDOM NERDY STUFF</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <button id="contactButton">Contact</button>
+        <div id="contactInfo" style="display: none;">
+            <p>Email: malikhashammehboob@gmail.com</p>
+            <p>Instagram: hashbrown_007</p>
+            <p>Number: 03370397507</p>
+        </div>
+        <button id="home" onclick="window.location.href='index.html'">Home</button>
+    </head>
+    <body>
+        <header class="text-center">
+            <img src="random.png.jpg" alt="Malik Hasham" class="profile-img">
+            <h1 class="display-3">Random Stuff</h1>
+            <p class="tagline">The rest of My Trades</p>
+        </header>
+
+        <section class="section" id="it">
+            <div class="container">
+                <h2 id="heading">RANDOM STUFF I HAVE DONE: </h2>
+                <p>This is just a quick rant about all the stuff that I have done, that I think is even slightly interesting: </p>
+                <ul class="list-group">
+                    <li class="list-group-item">> Built a 1400 pieces lego technic set at 9.</li>
+                    <li class="list-group-item">>Have solved a Rubiks Cube in 10 seconds(out of pratice now can do in 15 seconds).</li>
+                    <li class="list-group-item">>Somehow I also learnt how to Knitt.</li>
+                    <li class="list-group-item">>I also am a really good swimmer.</li>
+                    <li class="list-group-item">>Also do calesthenics and workout at the gym (So I am in really good shape).</li>
+                    <li class="list-group-item">>Can't believe I forgot about books till now, I am a major book worm and love to read novels.</li>
+                <p>Mostly importantly, I am eternally thankfull to Allah for all the blessings and for giving me the ability to achieve it all.</p>
+                </ul>
+            </div>
+        </section>
+
+        <footer class="text-center">
+            <p>&copy; 2024 Malik Hasham. All rights reserved.</p>
+        </footer>
+        <script>
+            document.getElementById("contactButton").onclick = function() {
+            var info = document.getElementById("contactInfo");
+            if (info.style.display === "none") {
+            info.style.display = "block";
+            } else {
+            info.style.display = "none";
+            }
+            };
+        </script>
+    </body>
+</html>

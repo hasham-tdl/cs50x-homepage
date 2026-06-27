@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Malik Hasham - Jack of all trades</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <button id="contactButton">Contact</button>
+        <div id="contactInfo" style="display: none;">
+            <p>Email: malikhashammehboob@gmail.com</p>
+            <p>Instagram: hashbrown_007</p>
+            <p>Number: 03370397507</p>
+        </div>
+        <button id="home" onclick="window.location.href='index.html'">Home</button>
+    </head>
+    <body>
+        <header class="text-center">
+            <img src="image_bw.png" alt="Malik Hasham" class="profile-img">
+            <h1 class="display-3">Malik Hasham</h1>
+            <p class="tagline">Jack of all trades</p>
+        </header>
+
+        <section class="section" id="biography">
+            <div class="container">
+                <h2 id="heading">01. My Biography</h2>
+                <p>Here is some boring stuff about me. Born in rawalpindi, Pakistan in 2007, and after spending most of my life in rawalpindi as well as living in other cities of Pakistan, I am now back here finishing the last few years of school.</p>
+            </div>
+        </section>
+
+        <section class="section" id="hobby">
+            <div class="container">
+                <h2 id="heading">02. Hobbies & Interests</h2>
+                <p>As I said before, I am a jack of all trades and no that does not include EVERYTHING, just the stuff I find interesting(which is nearly everything anyway). I learn or gain knowledge on seemingly useless stuff just because it sounds interesting. So which means that I have ended up with multiple hobbies/interests and not enough time for all. Here are some of the main ones: </p>
+                <div class="row">
+                    <div class="col-md-3 mb-4">
+                        <a href="it.html" class="btn btn-outline-light btn-lg w-100">IT</a>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <a href="aviation.html" class="btn btn-outline-light btn-lg w-100">Aviation</a>
+                    </div>
+                    <div class="col-md-3 mb-4">
+                        <a href="other.html" class="btn btn-outline-light btn-lg w-100">Other</a>
+                    </div>
+            </div>
+
+        </section>
+
+        <section class="section" id="Academics">
+            <div class="container">
+                <h2 id="heading">03. Academics and Future Possible Careers</h2>
+                <p>At this moment I am in the third year of O levels. All my academic life I have been a top achiever and as for future possible career paths, I am not yet sure which to persue. I plan on going into the IT industry, as a cybersecuirty or a software deloper, as well as the possibility of becoming an aerospace engineer and last is either going into civil aviation or airforce.</p>
+            </div>
+        </section>
+
+        <footer class="text-center">
+            <p>&copy; 2024 Malik Hasham. All rights reserved.</p>
+        </footer>
+
+        <script>
+            document.getElementById("contactButton").onclick = function() {
+            var info = document.getElementById("contactInfo");
+            if (info.style.display === "none") {
+            info.style.display = "block";
+            } else {
+            info.style.display = "none";
+            }
+            };
+        </script>
+    </body>
+</html>

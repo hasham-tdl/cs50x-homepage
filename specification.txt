@@ -1,0 +1,49 @@
+HTML:
+<!DOCTYPE html>
+<html>
+<head>
+<meta>
+<title>
+<link>
+<button>
+<div>
+<p1> (should be <p>)
+<img>
+<h1>
+<h2>
+<ul>
+<li>
+<footer>
+<script>
+
+CSS:
+font-family
+background-color
+padding
+color
+margin-bottom
+position
+top
+right
+background-color (used multiple times)
+border
+border-radius
+cursor
+transition
+z-index
+display
+box-shadow
+width
+height
+border-radius (used multiple times)
+margin
+font-size
+margin-top
+line-height
+margin-bottom (used multiple times)
+text-align
+padding-bottom
+padding-top
+
+Boostrap usage: Used bootstrap to make a neat list of interests in the other.html file.
+JavaScript: Was used to make the contact button interactable so it pop down to show the details when clicked.

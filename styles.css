@@ -1,0 +1,133 @@
+body{
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    background-color: #181818;
+    padding: 2rem 0;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+#contactButton {
+    position: fixed;
+    top: 20px;
+    right: 131px;
+    background-color: #333;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+#contactInfo {
+    position: fixed;
+    top: 75px;
+    right: 5px;
+    z-index: 9999; /* Ensure it appears above other elements */
+    display: none; /* Initially hide the dropdown */
+    background-color: #fff; /* White background for readability */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 5px; /* Rounded corners */
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    padding: 1rem; /* Internal padding for spacing */
+}
+
+#home {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #333;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.profile-img {
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+}
+
+
+
+.tagline {
+    font-size: 1.2rem;
+    margin-top: 0;
+    color: #E0E0E0;
+}
+
+.section {
+    padding: 20px;
+}
+
+p {
+    line-height: 1.5;
+    font-size: 1rem;
+}
+
+
+
+
+.btn {
+    background-color: #333;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #444;
+}
+
+.btn.mb-4 {
+    margin-bottom: 20rem;
+}
+#row {
+    margin-bottom: 20px;
+}
+footer {
+    background-color: #181818;
+    text-align: center;
+    color: #fff;
+    padding-bottom: 1px;
+    padding-top: 17px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    .container {
+      padding: 1rem;
+    }
+
+    .profile-img {
+      width: 150px;
+    }
+
+    h1 {
+      font-size: 2rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+    }
+}
